@@ -1,0 +1,13 @@
+{
+  "name": "cveezi-internal",
+  "description": "CVeezi plugins for internal testing.",
+  "owner": {
+    "name": "CVeezi"
+  },
+  "plugins": [
+    {
+      "name": "cveezi",
+      "source": "./"
+    }
+  ]
+}

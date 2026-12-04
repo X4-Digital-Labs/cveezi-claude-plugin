@@ -1,0 +1,21 @@
+{
+  "name": "cveezi",
+  "displayName": "CVeezi",
+  "version": "0.1.0",
+  "description": "Check a resume against a job posting, tailor it honestly, write cover letters, and find CVeezi templates, examples and career guides.",
+  "author": {
+    "name": "CVeezi",
+    "url": "https://cveezi.com"
+  },
+  "homepage": "https://cveezi.com",
+  "repository": "https://github.com/X4-Digital-Labs/cveezi-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "resume",
+    "cv",
+    "cover-letter",
+    "ats",
+    "job-search",
+    "career"
+  ]
+}

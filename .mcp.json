@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cveezi": {
+      "type": "http",
+      "url": "https://api.cveezi.com/mcp"
+    }
+  }
+}
