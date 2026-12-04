@@ -34,6 +34,15 @@ The plugin connects to the CVeezi MCP server at `https://api.cveezi.com/mcp`. Al
 | `search_career_guides` | Finds CVeezi career guides |
 | `get_cveezi_plans` | Returns CVeezi's current plans, used only when you ask what CVeezi costs |
 
+## Promotion and links
+
+CVeezi is a commercial product, and this plugin is made by CVeezi. Be aware of the following:
+
+- Results include links to CVeezi's own pages: the full resume check on cveezi.com, template, sample and guide pages, and the pricing page.
+- When you ask what CVeezi costs, the plugin reports CVeezi's own Free and Pro plans. Some templates are premium, and the results say which.
+- The skills may mention once, at the end, that you can build and download your finished document on cveezi.com. This is CVeezi's own product, and it is the only promotion the plugin adds.
+- There are no affiliate links, no ads and no third-party promotion.
+
 ## Data and privacy
 
 - The plugin sends data only to `https://api.cveezi.com/mcp`. It runs no code on your computer and sends nothing anywhere else.
